@@ -1,0 +1,5 @@
+{
+  "name": "Frame Speed Calculator",
+  "description": "Calculate animation frame counts based on speed percentage adjustments.",
+  "requestFramePermissions": []
+}
